@@ -1,90 +1,90 @@
 Export from pan https://apps.apple.com/cn/app/id1468401388
 
-🖥️IP 116.202.236.176（e2fa6·zo392节点  209个  0.44-0.83s）◀请命名,#genre#
-蜜桃传媒08,https://e2fa6.cdnedge.live/file/avple-images/hls/62e281f103f56d1e4c96563b/playlist.m3u8
-🍬糖心传媒24,https://zo3921.cdnedge.live/file/avple-asserts/hls/634c1a7c5c062344b76024c0/playlist.m3u8
-🌏麻豆传媒121,https://zo392.cdnedge.live/file/avple-images/hls/61c029c1ad3e743fbb4f96ef/playlist.m3u8
-🦈精东传媒16,https://e2fa6.cdnedge.live/file/avple-images/hls/62ec35ce5049f024f6e4496b/playlist.m3u8
-精东传媒17,https://e2fa6.cdnedge.live/file/avple-images/hls/630a8c5707a4b05da7f900ec/playlist.m3u8
-🍓麻豆传媒36,https://zo392.cdnedge.live/file/avple-images/hls/61d627e9f2772f49dcde1d56/playlist.m3u8
-❄️九一传媒08,https://e2fa61.cdnedge.live/file/avple-asserts/hls/6349eb49178aac72b27939ec/playlist.m3u8
-麻豆传媒03,https://e2fa61.cdnedge.live/file/avple-asserts/hls/6390a5f26a0e74630d6b4b46/playlist.m3u8
-🐴麻豆21,https://e2fa6.cdnedge.live/file/avple-images/hls/62bbeb0aea3d425e0a93b79b/playlist.m3u8
-🌼麻豆传媒192,https://zo392.cdnedge.live/file/avple-images/hls/6183363d86d3713512d4ddb0/playlist.m3u8
+🖥️传媒一区◀,#genre#
+🍑蜜桃传媒01,https://e2fa6.cdnedge.live/file/avple-images/hls/62e281f103f56d1e4c96563b/playlist.m3u8
+🍬糖心传媒01,https://zo3921.cdnedge.live/file/avple-asserts/hls/634c1a7c5c062344b76024c0/playlist.m3u8
+🌏麻豆传媒01,https://zo392.cdnedge.live/file/avple-images/hls/61c029c1ad3e743fbb4f96ef/playlist.m3u8
+🦈精东传媒01,https://e2fa6.cdnedge.live/file/avple-images/hls/62ec35ce5049f024f6e4496b/playlist.m3u8
+🦈精东传媒02,https://e2fa6.cdnedge.live/file/avple-images/hls/630a8c5707a4b05da7f900ec/playlist.m3u8
+🌏麻豆传媒02,https://zo392.cdnedge.live/file/avple-images/hls/61d627e9f2772f49dcde1d56/playlist.m3u8
+📽九一传媒01,https://e2fa61.cdnedge.live/file/avple-asserts/hls/6349eb49178aac72b27939ec/playlist.m3u8
+🌏麻豆传媒03,https://e2fa61.cdnedge.live/file/avple-asserts/hls/6390a5f26a0e74630d6b4b46/playlist.m3u8
+🌏麻豆传媒04,https://e2fa6.cdnedge.live/file/avple-images/hls/62bbeb0aea3d425e0a93b79b/playlist.m3u8
+🌼麻豆传媒05,https://zo392.cdnedge.live/file/avple-images/hls/6183363d86d3713512d4ddb0/playlist.m3u8
 🌹天美传媒53,https://e2fa6.cdnedge.live/file/avple-images/hls/622310d31fdb77263ccb386c/playlist.m3u8
 🍓精东传媒135,https://e2fa6.cdnedge.live/file/avple-images/hls/628cc69cde01360ccb2f8e9e/playlist.m3u8
-🍓蜜桃传媒179,https://zo392.cdnedge.live/file/avple-images/hls/626fb3183ddea14c11aa4aaa/playlist.m3u8
-🌏麻豆传媒89,https://zo392.cdnedge.live/file/avple-images/hls/61c84a892beaee4e833a9d6e/playlist.m3u8
+🍓蜜桃传媒02,https://zo392.cdnedge.live/file/avple-images/hls/626fb3183ddea14c11aa4aaa/playlist.m3u8
+🌏麻豆传媒06,https://zo392.cdnedge.live/file/avple-images/hls/61c84a892beaee4e833a9d6e/playlist.m3u8
 🌾国际传媒15,https://e2fa61.cdnedge.live/file/avple-asserts/hls/63a9e7a77c83ee68791a0200/playlist.m3u8
-🍓麻豆传媒53,https://e2fa6.cdnedge.live/file/avple-images/hls/624d663b8d83843ab3a678c5/playlist.m3u8
-🍓麻豆传媒112,https://e2fa6.cdnedge.live/file/avple-images/hls/61e532eddc7fbb10cb2c4eda/playlist.m3u8
-🍓麻豆传媒236,https://zo392.cdnedge.live/file/avple-images/hls/61772041ad20e84f6e46a0b1/playlist.m3u8
-🌏蜜桃传媒14,https://zo3921.cdnedge.live/file/avple-asserts/hls/6362655057da9326a9b1cdcf/playlist.m3u8
+🍓麻豆传媒07,https://e2fa6.cdnedge.live/file/avple-images/hls/624d663b8d83843ab3a678c5/playlist.m3u8
+🍓麻豆传媒08,https://e2fa6.cdnedge.live/file/avple-images/hls/61e532eddc7fbb10cb2c4eda/playlist.m3u8
+🍓麻豆传媒09,https://zo392.cdnedge.live/file/avple-images/hls/61772041ad20e84f6e46a0b1/playlist.m3u8
+🌏蜜桃传媒03,https://zo3921.cdnedge.live/file/avple-asserts/hls/6362655057da9326a9b1cdcf/playlist.m3u8
 🍓蜜心传媒35,https://zo392.cdnedge.live/file/avple-images/hls/62a1cb2956220431fa6b0d83/playlist.m3u8
 🌙精东传媒107,https://zo392.cdnedge.live/file/avple-images/hls/62924a7c777f8769be5fdfaa/playlist.m3u8
-🍓麻豆传媒07,https://e2fa6.cdnedge.live/file/avple-images/hls/628f85bd531f007e5ba30b01/playlist.m3u8
+🍓麻豆传媒10,https://e2fa6.cdnedge.live/file/avple-images/hls/628f85bd531f007e5ba30b01/playlist.m3u8
 🌏精东传媒92,https://e2fa6.cdnedge.live/file/avple-images/hls/61c847f52beaee4e833a9d68/playlist.m3u8
 🌏精东传媒07,https://zo3921.cdnedge.live/file/avple-asserts/hls/635ca01da17d7c0b274cd518/playlist.m3u8
 💦精东传媒33,https://zo392.cdnedge.live/file/avple-images/hls/62d0f80d3f2a4e362eb52b58/playlist.m3u8
 🍓精东传媒64,https://e2fa6.cdnedge.live/file/avple-images/hls/6284ea06c71b08247ee18e3a/playlist.m3u8
-🦈蜜桃传媒43,https://e2fa6.cdnedge.live/file/avple-images/hls/62ec00ad1eba2a19acd4b267/playlist.m3u8
-🌸蜜桃传媒15,https://e2fa6.cdnedge.live/file/avple-images/hls/62d4785075425b99bb694cd1/playlist.m3u8
+🦈蜜桃传媒04,https://e2fa6.cdnedge.live/file/avple-images/hls/62ec00ad1eba2a19acd4b267/playlist.m3u8
+🌸蜜桃传媒05,https://e2fa6.cdnedge.live/file/avple-images/hls/62d4785075425b99bb694cd1/playlist.m3u8
 🎥天美传媒07,https://zo392.cdnedge.live/file/avple-images/hls/62f12252ee458151a3a9ca57/playlist.m3u8
 🍻扣扣传媒08,https://e2fa6.cdnedge.live/file/avple-images/hls/631c6bdb1326542bf2813783/playlist.m3u8
-🌹麻豆传媒105,https://zo392.cdnedge.live/file/avple-images/hls/6215ac26cef8321ac4bf999f/playlist.m3u8
-🍓麻豆传媒140,https://zo392.cdnedge.live/file/avple-images/hls/6190ba513e002b78fa02b872/playlist.m3u8
-🍓麻豆传媒87,https://zo392.cdnedge.live/file/avple-images/hls/6246e3c7abd4e014b3b11182/playlist.m3u8
-🌏麻豆传媒112,https://zo392.cdnedge.live/file/avple-images/hls/61c6a599668fd93b4250a31b/playlist.m3u8
+🌹麻豆传媒11,https://zo392.cdnedge.live/file/avple-images/hls/6215ac26cef8321ac4bf999f/playlist.m3u8
+🍓麻豆传媒12,https://zo392.cdnedge.live/file/avple-images/hls/6190ba513e002b78fa02b872/playlist.m3u8
+🍓麻豆传媒13,https://zo392.cdnedge.live/file/avple-images/hls/6246e3c7abd4e014b3b11182/playlist.m3u8
+🌏麻豆传媒14,https://zo392.cdnedge.live/file/avple-images/hls/61c6a599668fd93b4250a31b/playlist.m3u8
 🐨国际传媒14,https://e2fa61.cdnedge.live/file/avple-asserts/hls/638d94525ed41a1a399ace07/playlist.m3u8
 🌙麻豆传媒22,https://e2fa6.cdnedge.live/file/avple-images/hls/62aad4a621a7da2e6584bc8c/playlist.m3u8
 🌏果冻传媒20,https://e2fa61.cdnedge.live/file/avple-asserts/hls/63625e4a57da9326a9b1cdc6/playlist.m3u8
 ❄️星空传媒10,https://e2fa61.cdnedge.live/file/avple-asserts/hls/6349e841178aac72b27939e6/playlist.m3u8
-🌊麻豆传媒06,https://e2fa6.cdnedge.live/file/avple-images/hls/62d9482468c56e095b085c5a/playlist.m3u8
+🌊麻豆传媒15,https://e2fa6.cdnedge.live/file/avple-images/hls/62d9482468c56e095b085c5a/playlist.m3u8
 🌏精东传媒29,https://e2fa6.cdnedge.live/file/avple-images/hls/61d8f89f188cab78b243b40d/playlist.m3u8
 🌼麻豆映画143,https://e2fa6.cdnedge.live/file/avple-images/hls/6190b7f93e002b78fa02b86d/playlist.m3u8
 🌏星空传媒133,https://e2fa6.cdnedge.live/file/avple-images/hls/61bd96b28cc57113d4874849/playlist.m3u8
-🍄麻豆传媒15,https://zo3921.cdnedge.live/file/avple-asserts/hls/63a6f530b449c67a826bde97/playlist.m3u8
-🐨麻豆映画05,https://e2fa61.cdnedge.live/file/avple-asserts/hls/638d97d55ed41a1a399ace0d/playlist.m3u8
-🦈麻豆传媒54,https://zo392.cdnedge.live/file/avple-images/hls/62ea88e91a22462b0d2693cb/playlist.m3u8
+🍄麻豆传媒16,https://zo3921.cdnedge.live/file/avple-asserts/hls/63a6f530b449c67a826bde97/playlist.m3u8
+🐨麻豆映画17,https://e2fa61.cdnedge.live/file/avple-asserts/hls/638d97d55ed41a1a399ace0d/playlist.m3u8
+🦈麻豆传媒18,https://zo392.cdnedge.live/file/avple-images/hls/62ea88e91a22462b0d2693cb/playlist.m3u8
 🍬九一传媒20,https://zo3921.cdnedge.live/file/avple-asserts/hls/634cf5a95c062344b76024c2/playlist.m3u8
-🔵麻豆映画43,https://e2fa61.cdnedge.live/file/avple-asserts/hls/636cc4f06a483f2f0bc18105/playlist.m3u8
-麻豆映画08,https://zo392.cdnedge.live/file/avple-images/hls/63203389d1d35e7485b7d068/playlist.m3u8
-🌙麻豆映画39,https://e2fa6.cdnedge.live/file/avple-images/hls/62a1c429de0057366eb1159a/playlist.m3u8
+🔵麻豆映画19,https://e2fa61.cdnedge.live/file/avple-asserts/hls/636cc4f06a483f2f0bc18105/playlist.m3u8
+🍓麻豆映画20,https://zo392.cdnedge.live/file/avple-images/hls/63203389d1d35e7485b7d068/playlist.m3u8
+🌙麻豆映画21,https://e2fa6.cdnedge.live/file/avple-images/hls/62a1c429de0057366eb1159a/playlist.m3u8
 ✨天美传媒10,https://zo392.cdnedge.live/file/avple-images/hls/62bd88f0d0fa6a48496bbf60/playlist.m3u8
-🍓麻豆映画传媒201,https://e2fa6.cdnedge.live/file/avple-images/hls/618072314d383b66797a6980/playlist.m3u8
-麻豆映画05,https://e2fa6.cdnedge.live/file/avple-images/hls/62e2866503f56d1e4c965641/playlist.m3u8
+🍓麻豆映画22,https://e2fa6.cdnedge.live/file/avple-images/hls/618072314d383b66797a6980/playlist.m3u8
+🍓麻豆映画23,https://e2fa6.cdnedge.live/file/avple-images/hls/62e2866503f56d1e4c965641/playlist.m3u8
 天美传媒08,https://zo392.cdnedge.live/file/avple-images/hls/62e4e2cd64d6ad45f65f31b8/playlist.m3u8
-🌙麻豆映画185,https://zo392.cdnedge.live/file/avple-images/hls/6284c1baef2c1c6dbc484243/playlist.m3u8
-🌏麻豆映画传媒102,https://zo392.cdnedge.live/file/avple-images/hls/61c6abed668fd93b4250a327/playlist.m3u8
-🐶麻豆映画传媒11,https://e2fa6.cdnedge.live/file/avple-images/hls/62b2dd12eec8264ea0826f30/playlist.m3u8
-🍓麻豆映画传媒207,https://zo392.cdnedge.live/file/avple-images/hls/617e2e88928f5924a8a3069d/playlist.m3u8
-🍁麻豆映画02,https://zo392.cdnedge.live/file/avple-images/hls/62db0fd075425b99bb694cf9/playlist.m3u8
-🌹麻豆映画72,https://zo392.cdnedge.live/file/avple-images/hls/621e189a833cfd3eefe736a3/playlist.m3u8
-蜜桃传媒08,https://zo392.cdnedge.live/file/avple-images/hls/630a901507a4b05da7f900f7/playlist.m3u8
-🌼麻豆映画114,https://zo392.cdnedge.live/file/avple-images/hls/6197abd1f1d93a199d1cf176/playlist.m3u8
-🌕蜜桃传媒59,https://zo392.cdnedge.live/file/avple-images/hls/61f9a7569053272327957ad7/playlist.m3u8
-🍓麻豆传媒116,https://zo392.cdnedge.live/file/avple-images/hls/627cde30afbf916250ff4d5b/playlist.m3u8
-🌻蜜桃传媒140,https://e2fa6.cdnedge.live/file/avple-images/hls/6239257ba14fb341a31f13da/playlist.m3u8
+🌙麻豆映画24,https://zo392.cdnedge.live/file/avple-images/hls/6284c1baef2c1c6dbc484243/playlist.m3u8
+🌏麻豆映画25,https://zo392.cdnedge.live/file/avple-images/hls/61c6abed668fd93b4250a327/playlist.m3u8
+🐶麻豆映画26,https://e2fa6.cdnedge.live/file/avple-images/hls/62b2dd12eec8264ea0826f30/playlist.m3u8
+🍓麻豆映画27,https://zo392.cdnedge.live/file/avple-images/hls/617e2e88928f5924a8a3069d/playlist.m3u8
+🍁麻豆映画28,https://zo392.cdnedge.live/file/avple-images/hls/62db0fd075425b99bb694cf9/playlist.m3u8
+🌹麻豆映画29,https://zo392.cdnedge.live/file/avple-images/hls/621e189a833cfd3eefe736a3/playlist.m3u8
+🍑蜜桃传媒06,https://zo392.cdnedge.live/file/avple-images/hls/630a901507a4b05da7f900f7/playlist.m3u8
+🌼麻豆映画30,https://zo392.cdnedge.live/file/avple-images/hls/6197abd1f1d93a199d1cf176/playlist.m3u8
+🌕蜜桃传媒07,https://zo392.cdnedge.live/file/avple-images/hls/61f9a7569053272327957ad7/playlist.m3u8
+🍓麻豆传媒31,https://zo392.cdnedge.live/file/avple-images/hls/627cde30afbf916250ff4d5b/playlist.m3u8
+🌻蜜桃传媒08,https://e2fa6.cdnedge.live/file/avple-images/hls/6239257ba14fb341a31f13da/playlist.m3u8
 🍁蜜桃传媒09,https://e2fa6.cdnedge.live/file/avple-images/hls/614bfcd7ce505b70619cc51a/playlist.m3u8
 🌏九一传媒97,https://e2fa6.cdnedge.live/file/avple-images/hls/61c6b09d668fd93b4250a32d/playlist.m3u8
-🌕蜜桃传媒80,https://e2fa6.cdnedge.live/file/avple-images/hls/61efa03b5d579208810784f5/playlist.m3u8
-🏀麻豆映画02,https://zo392.cdnedge.live/file/avple-images/hls/62e0d05b9749933e9645b3ed/playlist.m3u8
+🌕蜜桃传媒10,https://e2fa6.cdnedge.live/file/avple-images/hls/61efa03b5d579208810784f5/playlist.m3u8
+🏀麻豆映画32,https://zo392.cdnedge.live/file/avple-images/hls/62e0d05b9749933e9645b3ed/playlist.m3u8
 🌼星空传媒249,https://zo392.cdnedge.live/file/avple-images/hls/61730be116713849c8fc4708/playlist.m3u8
-🍀蜜桃传媒132,https://zo392.cdnedge.live/file/avple-images/hls/62792cb6e836607ba1f77b1f/playlist.m3u8
+🍀蜜桃传媒11,https://zo392.cdnedge.live/file/avple-images/hls/62792cb6e836607ba1f77b1f/playlist.m3u8
 🍓蜜心传媒33,https://zo392.cdnedge.live/file/avple-images/hls/62a1cbdf56220431fa6b0d84/playlist.m3u8
 🌏原创首播04,https://zo3921.cdnedge.live/file/avple-asserts/hls/635ca01da17d7c0b274cd51c/playlist.m3u8
-🌏麻豆传媒29,https://e2fa61.cdnedge.live/file/avple-asserts/hls/63616824762789063c4c97f8/playlist.m3u8
-🌱麻豆传媒51,https://zo392.cdnedge.live/file/avple-images/hls/630e8677c7dee322f1acb091/playlist.m3u8
-🌊蜜桃传媒36,https://e2fa6.cdnedge.live/file/avple-images/hls/62d93a1768c56e095b085c38/playlist.m3u8
+🌏麻豆传媒33,https://e2fa61.cdnedge.live/file/avple-asserts/hls/63616824762789063c4c97f8/playlist.m3u8
+🌱麻豆传媒34,https://zo392.cdnedge.live/file/avple-images/hls/630e8677c7dee322f1acb091/playlist.m3u8
+🌊蜜桃传媒12,https://e2fa6.cdnedge.live/file/avple-images/hls/62d93a1768c56e095b085c38/playlist.m3u8
 👛原创首播26,https://zo392.cdnedge.live/file/avple-images/hls/632487b675590f2b84022b8a/playlist.m3u8
 🍁原创首播19,https://zo392.cdnedge.live/file/avple-images/hls/6127d704e618d3791860c7d0/playlist.m3u8
 🌸原创首播41,https://zo392.cdnedge.live/file/avple-images/hls/62cde0d075425b99bb694cab/playlist.m3u8
-🍓麻豆传媒125,https://e2fa6.cdnedge.live/file/avple-images/hls/620c65b2d0ea7c7d841b2f3b/playlist.m3u8
+🍓麻豆传媒35,https://e2fa6.cdnedge.live/file/avple-images/hls/620c65b2d0ea7c7d841b2f3b/playlist.m3u8
 🌼星空传媒115,https://e2fa6.cdnedge.live/file/avple-images/hls/6197acc2f1d93a199d1cf179/playlist.m3u8
 🍓九一传媒166,https://e2fa6.cdnedge.live/file/avple-images/hls/618b96c552fe307992e91589/playlist.m3u8
 🌱扣扣传媒38,https://zo392.cdnedge.live/file/avple-images/hls/631290cd5cb7e416f04b40fd/playlist.m3u8
-🌹麻豆传媒106,https://e2fa6.cdnedge.live/file/avple-images/hls/6215ac63cef8321ac4bf99a0/playlist.m3u8
-🍓蜜桃传媒177,https://zo392.cdnedge.live/file/avple-images/hls/6284e5d0c71b08247ee18e35/playlist.m3u8
+🌹麻豆传媒36,https://e2fa6.cdnedge.live/file/avple-images/hls/6215ac63cef8321ac4bf99a0/playlist.m3u8
+🍓蜜桃传媒13,https://zo392.cdnedge.live/file/avple-images/hls/6284e5d0c71b08247ee18e35/playlist.m3u8
 🍁Prince46,https://zo392.cdnedge.live/file/avple-images/hls/609d2da26fbca77051d82c0b/playlist.m3u8
 🔥传媒18,https://zo392.cdnedge.live/file/avple-images/hls/62c83638e2c0320b65bf89b1/playlist.m3u8
 🌼传媒174,https://e2fa6.cdnedge.live/file/avple-images/hls/61869d2d8928100853d28993/playlist.m3u8
@@ -209,7 +209,7 @@ Export from pan https://apps.apple.com/cn/app/id1468401388
 🍻9传媒02,https://zo392.cdnedge.live/file/avple-images/hls/631c728f06c7072af6a03938/playlist.m3u8
 🌞传媒18,https://zo392.cdnedge.live/file/avple-images/hls/62bbee50ea3d425e0a93b79f/playlist.m3u8
 
-🖥️IP 159.69.73.163（1xp60节点  104个  0.45-0.86s）◀请命名,#genre#
+🖥️传媒二区◀,#genre#
 🌻传媒106,https://1xp60.cdnedge.live/file/avple-images/hls/6242c20a81f80f77774148ce/playlist.m3u8
 🦈8传媒37,https://1xp60.cdnedge.live/file/avple-images/hls/62ec042c1eba2a19acd4b26e/playlist.m3u8
 🌏10传媒68,https://1xp601.cdnedge.live/file/avple-asserts/hls/6355e5da54092e7600dd8ae3/playlist.m3u8
@@ -315,7 +315,7 @@ Export from pan https://apps.apple.com/cn/app/id1468401388
 🍁Prince01,https://1xp60.cdnedge.live/file/avple-images/hls/62dc615075425b99bb694d07/playlist.m3u8
 ☔️传媒01,https://1xp60.cdnedge.live/file/avple-images/hls/62db89da17262b38dbe62b9e/playlist.m3u8
 
-🖥️IP 199.36.103.195（t33.cdn2020.com节点  313个  0.51-5.95s）◀请命名,#genre#
+🖥️传媒三区◀,#genre#
 豆传媒.ID5215.畇希.主治医生隐患者,https://t33.cdn2020.com/video/m3u8/2023/02/05/05bf6d9e/index.m3u8
 豆传媒.ID5267.梦洁.禽们趁熟强上3P,https://t33.cdn2020.com/video/m3u8/2023/04/11/60ac9521/index.m3u8
 豆传媒.ID5376.米兰.恩好无赖竟然索要身体补偿,https://t33.cdn2020.com/video/m3u8/2023/12/16/fd546e72/index.m3u8
@@ -630,7 +630,7 @@ Export from pan https://apps.apple.com/cn/app/id1468401388
 豆传媒.IDG5458.梦柔.催眠师极品少,https://t33.cdn2020.com/video/m3u8/2024/07/16/436929c3/index.m3u8
 豆传媒.ID5359.晨沁.与外卖小一起3P调教,https://t33.cdn2020.com/video/m3u8/2023/09/29/f2d7cd51/index.m3u8
 
-🖥️IP 135.181.176.13（d862cp·q2cyl7·u89ey节点  146个  0.58-3.31s）◀请命名,#genre#
+🖥️传媒四区◀,#genre#
 🦈8传媒31,https://d862cp.cdnedge.live/file/avple-images/hls/62ec03b31eba2a19acd4b26d/playlist.m3u8
 🌹传媒130,https://d862cp.cdnedge.live/file/avple-images/hls/620b88afd0ea7c7d841b2f35/playlist.m3u8
 🌙传媒136,https://d862cp.cdnedge.live/file/avple-images/hls/628cc65ede01360ccb2f8e9d/playlist.m3u8
@@ -778,7 +778,7 @@ Export from pan https://apps.apple.com/cn/app/id1468401388
 🍓1传媒72,https://u89ey.cdnedge.live/file/avple-images/hls/61ce1171b418404e15c81303/playlist.m3u8
 🌏传媒31,https://u89ey.cdnedge.live/file/avple-images/hls/61d8f8da188cab78b243b40e/playlist.m3u8
 
-🖥️IP 95.216.71.26（10j99·je40u节点  90个  0.69-1.34s）◀请命名,#genre#
+🖥️传媒五区◀,#genre#
 🦈8传媒41,https://je40u.cdnedge.live/file/avple-images/hls/62ec01651eba2a19acd4b269/playlist.m3u8
 🌏11传媒09,https://je40u1.cdnedge.live/file/avple-asserts/hls/6362694f57da9326a9b1cdd6/playlist.m3u8
 🌙传媒111,https://je40u.cdnedge.live/file/avple-images/hls/62924770777f8769be5fdfa6/playlist.m3u8
@@ -870,7 +870,7 @@ Export from pan https://apps.apple.com/cn/app/id1468401388
 🌱何苗11,https://10j99.cdnedge.live/file/avple-images/hls/6070dc7890160a18a06bac77/video_1.m3u8
 🍓4传媒105,https://je40u.cdnedge.live/file/avple-images/hls/6242c0df81f80f77774148cb/playlist.m3u8
 
-🖥️IP 135.181.75.176（8bb88节点  45个  0.73-2.78s）◀请命名,#genre#
+🖥️传媒六区◀,#genre#
 🌱夜夜07,https://8bb88.cdnedge.live/file/avple-images/hls/61630fed114a6a29b065cdec/playlist.m3u8
 🍀传媒11,https://8bb88.cdnedge.live/file/avple-images/hls/628f7f67531f007e5ba30af7/playlist.m3u8
 🌙传媒15,https://8bb88.cdnedge.live/file/avple-images/hls/62ac66641ea6384bb6ca9f8a/playlist.m3u8
@@ -897,7 +897,7 @@ Export from pan https://apps.apple.com/cn/app/id1468401388
 🍶9传媒02,https://8bb88.cdnedge.live/file/avple-images/hls/63319d962c0e7f1990d72eef/playlist.m3u8
 🌕传媒08,https://8bb88.cdnedge.live/file/avple-images/hls/62059fcbd69d37216eb636da/playlist.m3u8
 🌙传媒195,https://8bb88.cdnedge.live/file/avple-images/hls/6280d34eef039d550798916c/playlist.m3u8
-豆传媒.ID5246.姚茜.血衣天使之复仇,https://8bb881.cdnedge.live/file/avple-asserts/hls/6426cf69f25a0871d9657dad/playlist.m3u8
+豆传媒.ID5246,https://8bb881.cdnedge.live/file/avple-asserts/hls/6426cf69f25a0871d9657dad/playlist.m3u8
 🌹传媒103,https://8bb88.cdnedge.live/file/avple-images/hls/6215b6b3cef8321ac4bf99a3/playlist.m3u8
 🌱夜夜03,https://8bb88.cdnedge.live/file/avple-images/hls/60f31e3279955a4128ee876a/playlist.m3u8
 🍓1传媒49,https://8bb88.cdnedge.live/file/avple-images/hls/61d22e41fc53091229805814/playlist.m3u8
