@@ -3,11 +3,8 @@ var SRC_URL = 'https://gh-proxy.com/https://raw.githubusercontent.com/LIUJEI/TB/
 var USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36';
 var CACHE_TTL = 1800000;
 var TIMEOUT = 20000;
-
 var DESC_PREFIX = '';
 var LOCK_TIP = '';
-
-// 分组封面覆盖(键=分组名, 值=图片地址)
 var GROUP_PIC_OVERRIDE = {
     '🖥️传媒一区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
     '🖥️传媒二区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
