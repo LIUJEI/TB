@@ -1,19 +1,15 @@
-// 芸直播 - TVBox QuickJS (txt 直播源直连版)
-// 源格式: 分组名,#genre#  +  频道名,URL$备注
-// 分组: 🇨🇳芸芸公告🇨🇳 / 📡咪咕央卫 / 📡咪咕頻道 / 📺港澳代理 / 🎹音樂欣賞 / 👑會員頻道
-// 会员分组名以 _密码 结尾（如 👑會員頻道_1234），界面隐藏后缀；在搜索框输入该密码即可解锁会员频道
 
 var SRC_URL = 'https://gh-proxy.com/https://raw.githubusercontent.com/LIUJEI/TB/master/drpy/传媒.php';
 var USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36';
 var CACHE_TTL = 1800000;
 var TIMEOUT = 20000;
 
-var DESC_PREFIX = '【琉🔹芸❤广告勿信👉剧情】📢';
-var LOCK_TIP = '🔒 会员频道需要密码：在搜索框输入会员密码即可解锁';
+var DESC_PREFIX = '';
+var LOCK_TIP = '';
 
 // 分组封面覆盖(键=分组名, 值=图片地址)
 var GROUP_PIC_OVERRIDE = {
-    '🖥️传媒一区◀': 'https://gitee.com/lyun_1_0/TS/raw/main/lib/MH.jpg',
+    '🖥️传媒一区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
     '🖥️传媒二区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
     '🖥️传媒三区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
     '🖥️传媒四区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
