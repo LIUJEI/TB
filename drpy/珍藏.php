@@ -18,6 +18,7 @@ JDYP042約啪HOT到家part7,https://vip2.slbfsl.com/20230121/zJLlCJX3/index.m3u8
 开操黑丝极品白虎鲍鱼！bb紧嫩又好操！,https://vip1.slbfsl.com/20230106/VweJ1E8U/index.m3u8
 白丝体操服的诱惑,https://vip2.slbfsl.com/20230126/hwoUteei/index.m3u8
 白领OL下班后想冷靜一下,https://vip2.slbfsl.com/20230126/w4rBjnbs/index.m3u8
+
 制服丝袜,#genre#
 M髒話面具,https://vip2.slbfsl.com/20230323/NB0yo3qS/index.m3u8
 噂の裏風俗体験し-part 11,https://vip2.slbfsl.com/20230304/0wFLqWI5/index.m3u8
@@ -32,6 +33,7 @@ ATI-D-166 潜入捜査官、堕ちるまで… 白咲舞,https://vip2.slbfsl.com
 SSIS-332 【很燥熱的話就讓她幫你口吧】不懂拒絕 最喜歡口交的優等生 潮美舞,https://vip2.slbfsl.com/20230204/XTOMJa5M/index.m3u8
 あなたの為なら一晩だけ上司に抱かれてきます,https://vip2.slbfsl.com/20230324/7ye0nuSs/index.m3u8
 イキそうになっても責めるの止めないよ？,https://vip2.slbfsl.com/20230324/TZDbcqDt/index.m3u8
+
 中文字幕,#genre#
 にレズ解禁されちゃったSPECIAL！,https://vip2.slbfsl.com/20230330/WTY3cUNz/index.m3u8
 -全身敏感体質のキャンギャルEカップ！,https://vip2.slbfsl.com/20230312/6BLBfjQU/index.m3u8
@@ -41,6 +43,7 @@ SSIS-332 【很燥熱的話就讓她幫你口吧】不懂拒絕 最喜歡口交�
 -流出版-いつでも挿れ放題な催眠！,https://vip2.slbfsl.com/20230310/TF4lfl2J/index.m3u8
 SHK-D-523 美畜同好会 強姦標的 List.01 製薬会社セールスレディ編 仁美まどか,https://vip2.slbfsl.com/20230318/k0h0fFPg/index.m3u8
 NATR-626-CN 苦しい家計を体で補填 七瀬ひな,https://vip2.slbfsl.com/20230414/Gp4lLcni/index.m3u8
+
 东南亚AV,#genre#
 ゲームと精子が大好きです,https://vip2.slbfsl.com/20230326/7l8gdPGC/index.m3u8
 裤子一脱准备榨干,https://vip1.slbfsl.com/20221106/cpA19kbV/index.m3u8
@@ -61,40 +64,46 @@ Suppin業餘?De S的Suppin娘?,https://vip2.slbfsl.com/20230323/EkfjYnqH/index.m
 -流出版-吉澤明步無碼流出2！,https://vip2.slbfsl.com/20230310/dsDE7Ml0/index.m3u8
 大學生情侶上情趣酒店,https://vip2.slbfsl.com/20230409/DftpQcfN/index.m3u8
 老公打来了不要在插进来了,https://vip1.slbfsl.com/20221108/TN0YOpnO/index.m3u8
+
 欺辱凌辱,#genre#
 清純を装って喰い散らかしにきただけの腰かけヤリマン新入社員,https://vip2.slbfsl.com/20230226/qfjQ8zDH/index.m3u8
 Belochu Slut的傻瓜,https://vip2.slbfsl.com/20230322/5WXOPE42/index.m3u8
 目の肥えた視聴者が選んだ,https://vip2.slbfsl.com/20230225/Az07cNsV/index.m3u8
 鬼逝 – 78,https://vip2.slbfsl.com/20230412/gXFTYvm0/index.m3u8
 高潮快樂雜技演員昏厥罐,https://vip2.slbfsl.com/20230411/A09kKysq/index.m3u8
+
 闷骚护士,#genre#
 RCTD-482 妄想アイテム究極進化シリーズ 凍結姦 星仲心美,https://vip2.slbfsl.com/20230131/bqdaObiS/index.m3u8
 傲娇白富美约啪寻爱,https://vip2.slbfsl.com/20230125/2wKGMI9m/index.m3u8
+
 强奸乱伦,#genre#
 極品巨奶辣妹,https://vip2.slbfsl.com/20230413/KAoyQxR2/index.m3u8
 キスからはじまる母と息子の愛情、密着、濃厚セックス,https://vip2.slbfsl.com/20230327/43R0C70r/index.m3u8
 LiveサムライSPパッケージ,https://vip2.slbfsl.com/20230322/ZgtivipR/index.m3u8
 近所で可愛いと有名な子を飼ってます,https://vip2.slbfsl.com/20230416/qsQTauNX/index.m3u8
+
 女优系列,#genre#
 チンポの扱い方を実践で教えてアゲル！,https://vip2.slbfsl.com/20230329/WqysdEwi/index.m3u8
 鳳凰の入れ墨,https://vip2.slbfsl.com/20230411/KaG9EeW2/index.m3u8
 本能のまま乱れ狂う濃厚すぎる鉄板SEX 篠田ゆう,https://vip2.slbfsl.com/20230405/seSXwPZS/index.m3u8
 ボンテージコスで興奮しなさいッ,https://vip2.slbfsl.com/20230402/8OvJIH9A/index.m3u8
 ?今天蝕刻一整天?,https://vip2.slbfsl.com/20230415/yeahjKmU/index.m3u8
+
 欧美精品,#genre#
 Strict teacher Romi Rain punishes a disobedient truant Giselle Palmer in front of the whole class,https://vip1.slbfsl.com/20221109/rNnRDA5h/index.m3u8
 Olivia Austin - Beautiful like an angel and lustful like a demon,https://vip1.slbfsl.com/20221102/b01DxLdt/index.m3u8
 Slender fitness girl Sasha Rose takes two cocks in the sauna,https://vip1.slbfsl.com/20221109/1Es6wKuK/index.m3u8
 Tattooed hot MILF Synthia Fixx gets assfucked from behindmp4,https://vip1.slbfsl.com/20221016/D5eWJFFH/index.m3u8
+
 国产色情,#genre#
 爱心魔法棒连续抽插粉嫩逼逼高潮不断,https://vip1.slbfsl.com/20221217/aWtBTKmx/index.m3u8
 约炮美容院老板娘穿着情趣内衣干奶子貌似又大了直接干到高潮,https://vip2.slbfsl.com/20230330/nwT5sVyo/index.m3u8
 JD059  百萬交易,https://vip2.slbfsl.com/20230119/skQNbt4q/index.m3u8
 JDYP007  農民工約啪小嫩妹,https://vip2.slbfsl.com/20230121/vKmaQFIF/index.m3u8
-唯美港姐,#genre#
 小情侣上完课直接回宿舍开～,https://vip2.slbfsl.com/20230411/d2rcQgGq/index.m3u8
 刚认识的极品空姐约到酒店交欢,https://vip2.slbfsl.com/20230130/PRiVebRB/index.m3u8
 可爱少年在B中乱搞假阳具,https://vip2.slbfsl.com/20230204/eVtWAp3w/index.m3u8
+
 日本精品,#genre#
 ハロウィンはコスプレしてパコりたい。あいみ Hカップ,https://vip2.slbfsl.com/20230330/gwTyZEmE/index.m3u8
 NTR自慢日記～Gカップの生意気教育ママを、媚薬と巨チンでイカせまくって ここまでの潮吹きドマゾ雌犬に…,https://vip2.slbfsl.com/20230323/FM9PhhZH/index.m3u8
@@ -107,21 +116,16 @@ NTR自慢日記～Gカップの生意気教育ママを、媚薬と巨チンで�
 流出版-美雪艾莉絲無碼流出,https://vip2.slbfsl.com/20230419/dEYPZ68k/index.m3u8
 超高級中出し専門ソープ リリー,https://vip2.slbfsl.com/20230405/ZJZOXM43/index.m3u8
 そのまま內部に中出しです,https://vip2.slbfsl.com/20230329/Vm73up3u/index.m3u8
-🔞激情肆区,#genre#
-國產源擼閣②,https://lbbf9.com/20191030/hwjpxFVH/index.m3u8
-1.2米大长腿第02集,https://lbbf9.com/20200225/IfoWBV5a/index.m3u8
-國產源擼閣①,https://lbbf9.com/20191102/8tOZ9w12/index.m3u8
-國產源擼閣⑩,https://lbbf9.com/20191112/hritZ6s1/index.m3u8
-國產源擼閣③,https://lbbf9.com/20191030/8Zgys1TO/index.m3u8
-亚洲无码,#genre#
+
+🔞亚洲无码,#genre#
 モデルコレクション,https://vip2.slbfsl.com/20230403/K9biWwuH/index.m3u8
 従順なスク水娘にイタズラしちゃお,https://vip2.slbfsl.com/20230408/QMfdBeAc/index.m3u8
 到東京熱,https://vip2.slbfsl.com/20230409/4A3yJtng/index.m3u8
 マン筋際立つぱっつぱつの競泳水着,https://vip2.slbfsl.com/20230402/5aJvcy0n/index.m3u8
-🔞亚洲无码,#genre#
 結婚生活はうまくいっているけれど、,https://vip2.slbfsl.com/20230415/RSp2pn9f/index.m3u8
 就活ストレスはセックスで解消！！,https://vip2.slbfsl.com/20230416/c1TaSLkv/index.m3u8
 美BODYに膣内暴発-Part 1,https://vip2.slbfsl.com/20230420/jTDzqNUh/index.m3u8
+
 口交颜射,#genre#
 面接メンエス盗撮 リンカさん,https://vip2.slbfsl.com/20230421/73goiTqA/index.m3u8
 OLを会社帰りに鬼中出し,https://vip2.slbfsl.com/20230323/Vk23ZbOZ/index.m3u8
@@ -129,35 +133,19 @@ OLを会社帰りに鬼中出し,https://vip2.slbfsl.com/20230323/Vk23ZbOZ/index
 南部デートパート1のSEX,https://vip2.slbfsl.com/20230421/1erMFhLl/index.m3u8
 ロリコン専用ソープらんど4,https://vip2.slbfsl.com/20230404/hnt5LdCX/index.m3u8
 SSN-I-655 交わる体液、濃密セックス 完全ノーカットスペシャル 新名あみん,https://vip2.slbfsl.com/20230318/ndQhur9K/index.m3u8
-🔞激情叁区,#genre#
+
+🔞激情专区,#genre#
+國產源擼閣②,https://lbbf9.com/20191030/hwjpxFVH/index.m3u8
+1.2米大长腿第02集,https://lbbf9.com/20200225/IfoWBV5a/index.m3u8
+國產源擼閣①,https://lbbf9.com/20191102/8tOZ9w12/index.m3u8
+國產源擼閣⑩,https://lbbf9.com/20191112/hritZ6s1/index.m3u8
+國產源擼閣③,https://lbbf9.com/20191030/8Zgys1TO/index.m3u8
 大陆10,https://vip4.ddyunbo.com/20210213/Sbi4AGZG/index.m3u8?skipl=1
 大陆31,https://dadi-bo.com/20181214/AiWZdPFj/index.m3u8?skipl=1
 大陆17,https://vip4.ddyunbo.com/20210211/pJ8AqyYi/index.m3u8?skipl=1
 大陆19,https://vip4.ddyunbo.com/20210210/0iQpoB03/index.m3u8?skipl=1
 大陆1,https://vip4.ddyunbo.com/20210221/gS5t2jEz/index.m3u8?skipl=1
 大陆18,https://vip4.ddyunbo.com/20210210/Mbxb1Kdf/index.m3u8?skipl=1
-AM,#genre#
-MyCamTV Young (720p),http://live.mycamtv.com/young.m3u8
-MyCamTV Asian (720p),https://live.mycamtv.com/asian.m3u8
-MyCamTV MILF (720p),http://live.mycamtv.com/milf.m3u8
-AdultIPTV.net Live Cams (720p),https://cdn.adultiptv.net/livecams.m3u8
-MyCamTV Medium (720p),http://live.mycamtv.com/medium.m3u8
-MyCamTV Blowjob (720p),http://live.mycamtv.com/blowjob.m3u8
-AdultIPTV.net Cuckold (720p),https://cdn.adultiptv.net/cuckold.m3u8
-AdultIPTV.net Blowjob (720p),https://cdn.adultiptv.net/blowjob.m3u8
-MyCamTV Brunette (720p),https://live.mycamtv.com/brunette.m3u8
-AdultIPTV.net Gay (720p),https://cdn.adultiptv.net/gay.m3u8
-MyCamTV Big Ass (720p),https://live.mycamtv.com/defstream.m3u8
-一本03,http://live.redtraffic.xyz:80/bigass.m3u8
-欧美02,http://live.redtraffic.xyz/bigass.m3u8?fluxuslust.m3u8
-欧美01,http://live.redtraffic.xyz/threesome.m3u8?fluxuslust.m3u8
-一本00,https://vip4.ddyunbo.com/20210208/6LaKp6lZ/index.m3u8
-松视2,http://live.redtraffic.xyz:80/bigdick.m3u8
-松视1,http://live.redtraffic.xyz:80/fetish.m3u8
-玩美台,http://live.redtraffic.xyz:80/pov.m3u8
-二本01,https://vip4.ddyunbo.com/20210209/dEzJjeSU/index.m3u8
-二本04,http://live.redtraffic.xyz:80/blowjob.m3u8
-🔞激情壹区,#genre#
 欧美媒松視2,http://live.redtraffic.xyz/fetish.m3u8
 欧美版K频道,http://live.redtraffic.xyz:80/threesome.m3u8
 欧美版K频道,http://live.redtraffic.xyz/threesome.m3u8fluxuslust.m3u8
@@ -190,10 +178,35 @@ Brunette_Girls,http://live.mycamtv.com/brunette.m3u8
 Gay,http://live.redtraffic.xyz/gay.m3u8
 欧美版玩美,http://live.redtraffic.xyz/pov.m3u8fluxuslust.m3u8
 欧美版二本道,http://live.redtraffic.xyz/blowjob.m3u8?fluxuslust.m3u8
+
+AM,#genre#
+MyCamTV Young (720p),http://live.mycamtv.com/young.m3u8
+MyCamTV Asian (720p),https://live.mycamtv.com/asian.m3u8
+MyCamTV MILF (720p),http://live.mycamtv.com/milf.m3u8
+AdultIPTV.net Live Cams (720p),https://cdn.adultiptv.net/livecams.m3u8
+MyCamTV Medium (720p),http://live.mycamtv.com/medium.m3u8
+MyCamTV Blowjob (720p),http://live.mycamtv.com/blowjob.m3u8
+AdultIPTV.net Cuckold (720p),https://cdn.adultiptv.net/cuckold.m3u8
+AdultIPTV.net Blowjob (720p),https://cdn.adultiptv.net/blowjob.m3u8
+MyCamTV Brunette (720p),https://live.mycamtv.com/brunette.m3u8
+AdultIPTV.net Gay (720p),https://cdn.adultiptv.net/gay.m3u8
+MyCamTV Big Ass (720p),https://live.mycamtv.com/defstream.m3u8
+一本03,http://live.redtraffic.xyz:80/bigass.m3u8
+欧美02,http://live.redtraffic.xyz/bigass.m3u8?fluxuslust.m3u8
+欧美01,http://live.redtraffic.xyz/threesome.m3u8?fluxuslust.m3u8
+一本00,https://vip4.ddyunbo.com/20210208/6LaKp6lZ/index.m3u8
+松视2,http://live.redtraffic.xyz:80/bigdick.m3u8
+松视1,http://live.redtraffic.xyz:80/fetish.m3u8
+玩美台,http://live.redtraffic.xyz:80/pov.m3u8
+二本01,https://vip4.ddyunbo.com/20210209/dEzJjeSU/index.m3u8
+二本04,http://live.redtraffic.xyz:80/blowjob.m3u8
+
+
 萝莉少女,#genre#
 Mは目を開けますか,https://vip2.slbfsl.com/20230323/8YoiYdFt/index.m3u8
 中に出すまで逃さない！1,https://vip2.slbfsl.com/20230304/w3U5PLjp/index.m3u8
 所有作品完成8小時,https://vip2.slbfsl.com/20230228/dVpWjPBq/index.m3u8
+
 🔞一本道,#genre#
 一本道_110,https://vip4.ddyunbo.com/20191125/b7iK6Oay/index.m3u8
 一本道_105,https://vip4.ddyunbo.com/20191203/lrQfHler/index.m3u8
@@ -254,11 +267,18 @@ Mは目を開けますか,https://vip2.slbfsl.com/20230323/8YoiYdFt/index.m3u8
 一本道_299,https://vip4.ddyunbo.com/20191201/VqS0cJUT/index.m3u8
 一本道_7,https://vip4.ddyunbo.com/20210203/DYtc79vE/index.m3u8
 一本道_77,https://vip4.ddyunbo.com/20191104/5Br1zP28/index.m3u8
-欧美,#genre#
+
+歐美,#genre#
 Live Cams,http://cdn.adultiptv.net/livecams.m3u8
 Interracial,http://cdn.adultiptv.net/interracial.m3u8
 Lesbian,http://cdn.adultiptv.net/lesbian.m3u8
 Gay,http://cdn.adultiptv.net/gay.m3u8
+Compilation,http://cdn.adultiptv.net/compilation.m3u8
+Threesome,http://live.redtraffic.xyz/threesome.m3u8
+Hardcore,http://live.redtraffic.xyz/hardcore.m3u8
+BigTits,http://live.redtraffic.xyz/bigtits.m3u8
+Lesbian,http://live.redtraffic.xyz/lesbian.m3u8
+
 成人频道,#genre#
 Rough,http://live.adultiptv.net/rough.m3u8
 Gangbang,http://live.adultiptv.net/gangbang.m3u8
@@ -273,12 +293,9 @@ Blowjob,http://live.adultiptv.net/blowjob.m3u8
 Blonde,http://live.adultiptv.net/blonde.m3u8
 Asian,http://live.adultiptv.net/asian.m3u8
 Anal,http://live.adultiptv.net/anal.m3u8
-歐美,#genre#
-Compilation,http://cdn.adultiptv.net/compilation.m3u8
-Threesome,http://live.redtraffic.xyz/threesome.m3u8
-Hardcore,http://live.redtraffic.xyz/hardcore.m3u8
-BigTits,http://live.redtraffic.xyz/bigtits.m3u8
-Lesbian,http://live.redtraffic.xyz/lesbian.m3u8
+
+
+
 👑會員頻道,#genre#
 移动网专用,
 齐藤丽.咖啡店搭讪温柔,https://t33.cdn2020.com/video/m3u8/2023/04/18/a703c32c/index.m3u8
