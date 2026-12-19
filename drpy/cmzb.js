@@ -13,11 +13,12 @@ var LOCK_TIP = '🔒 会员频道需要密码：在搜索框输入会员密码�
 
 // 分组封面覆盖(键=分组名, 值=图片地址)
 var GROUP_PIC_OVERRIDE = {
-    '🇨🇳魔盒公告🇨🇳': 'https://gitee.com/lyun_1_0/TS/raw/main/lib/魔盒.jpg',
-    '📡网通頻道': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
-    '📡咪咕頻道': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/咪咕.jpg',
-    '📡IPV6频道': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/魔盒.jpg',
-    '👑音樂欣賞': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/音乐.jpg'
+    '🖥️传媒一区◀': 'https://gitee.com/lyun_1_0/TS/raw/main/lib/MH.jpg',
+    '🖥️传媒二区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
+    '🖥️传媒三区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
+    '🖥️传媒四区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
+    '🖥️传媒五区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg',
+    '🖥️传媒六区◀': 'https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/至尊.jpg'
 };
 
 var CACHE = { ts: 0, groups: null };
