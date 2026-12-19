@@ -267,10 +267,10 @@ Mは目を開けますか,https://vip2.slbfsl.com/20230323/8YoiYdFt/index.m3u8
 一本道_299,https://vip4.ddyunbo.com/20191201/VqS0cJUT/index.m3u8
 一本道_7,https://vip4.ddyunbo.com/20210203/DYtc79vE/index.m3u8
 一本道_77,https://vip4.ddyunbo.com/20191104/5Br1zP28/index.m3u8
-一本道001", 极射 村上ことのhttps://m3u8.34cdn.com/newhd/202309/651038bd37926f1bd8c33609/hls/index.m3u8
-一本道002",肉穴外露的誘惑牧瀨美沙https://m3u8.34cdn.com/newhd/202212/63a08b6bd287231edf82c103/hls/index.m3u8
-一本道003",S气的痴女辣妹不考虑就被巨根插https://m3u8.34cdn.com/newhd/202202/62029057394d922042644241/hls/index.m3u8
-一本道004", 大きなイチモツを顶戴！https://m3u8.34cdn.com/newhd/202309/651066e67ebb8b1bc4c7b320/hls/index.m3u8
+一本道001",https://m3u8.34cdn.com/newhd/202309/651038bd37926f1bd8c33609/hls/index.m3u8
+一本道002",https://m3u8.34cdn.com/newhd/202212/63a08b6bd287231edf82c103/hls/index.m3u8
+一本道003",https://m3u8.34cdn.com/newhd/202202/62029057394d922042644241/hls/index.m3u8
+一本道004",https://m3u8.34cdn.com/newhd/202309/651066e67ebb8b1bc4c7b320/hls/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="一本道1pondo",彩月朱莉～彩月朱莉特别版～ 1pondo_082720_001
 https://m3u8.34cdn.com/newhd/202107/d02da68545004f4f4dfb939d872d2a5b/hls/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="一本道1pondo",和你老婆来一砲 北岛玲 _1pondo_010415_004
