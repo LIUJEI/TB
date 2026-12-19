@@ -315,9 +315,6 @@ Export from pan https://apps.apple.com/cn/app/id1468401388
 🍁Prince01,https://1xp60.cdnedge.live/file/avple-images/hls/62dc615075425b99bb694d07/playlist.m3u8
 ☔️传媒01,https://1xp60.cdnedge.live/file/avple-images/hls/62db89da17262b38dbe62b9e/playlist.m3u8
 
-🌐m3u8.34cdn.com（多IP CDN）（1个  0.57-0.57s）◀请命名,#genre#
-素人AV面試尋找麻豆工作中，看到AV女優求人廣告應募而來美音奏10musume07132101,https://m3u8.34cdn.com/newhd/202212/63a08b6bd287231edf82c1b7/hls/index.m3u8
-
 🖥️IP 199.36.103.195（t33.cdn2020.com节点  313个  0.51-5.95s）◀请命名,#genre#
 豆传媒.ID5215.畇希.主治医生隐患者,https://t33.cdn2020.com/video/m3u8/2023/02/05/05bf6d9e/index.m3u8
 豆传媒.ID5267.梦洁.禽们趁熟强上3P,https://t33.cdn2020.com/video/m3u8/2023/04/11/60ac9521/index.m3u8
