@@ -16,8 +16,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "live" / "mg.txt"
 GROUP = "🇭🇰咪咕秒播"
-# 源站提取后追加的空分区（占位，待用户后续手动填内容）
-EXTRA_SECTIONS = ["🇭🇰咪咕高清", "🇭🇰传媒合集", "🇭🇰珍藏合集"]
 SRC = "https://g.blfrp.cn/https://raw.githubusercontent.com/Supprise0901/TVBox_live/refs/heads/main/live.txt"
 STAMP_URL = "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8"
 
@@ -53,13 +51,35 @@ def main():
         return 1
 
     now = datetime.now(timezone(timedelta(hours=8))).strftime("%Y/%m/%d %H:%M")
-    body = [f"{GROUP},#genre#", f"{now},{STAMP_URL}"] + migu
-    # 追加 3 个空分区占位
-    for sec in EXTRA_SECTIONS:
-        body += ["", f"{sec},#genre#", ""]
+    new_group = [f"{GROUP},#genre#", f"{now},{STAMP_URL}"] + migu
+
+    # 只替换「🇭🇰咪咕秒播」段，其他段（含用户手动添加的内容）原样保留
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    if OUT.exists():
+        old = OUT.read_text(encoding="utf-8").split("\n")
+    else:
+        old = []
+
+    # 定位旧文件中 GROUP 段的起止行
+    start = end = -1
+    for i, line in enumerate(old):
+        if line.strip() == f"{GROUP},#genre#":
+            start = i
+        elif start >= 0 and "#genre#" in line and i > start:
+            end = i
+            break
+    if end < 0:
+        end = len(old)
+
+    if start >= 0:
+        body = old[:start] + new_group + old[end:]
+        print(f"原地替换 {GROUP} 段（保留其他段）")
+    else:
+        body = new_group + [""] + old
+        print(f"新增 {GROUP} 段")
+
     OUT.write_text("\n".join(body) + "\n", encoding="utf-8")
-    print(f"已写入 {OUT}：{len(migu)} 条 + {len(EXTRA_SECTIONS)} 个空分区（更新时间 {now}）")
+    print(f"已写入 {OUT}：{len(migu)} 条（更新时间 {now}）")
 
     # git commit + push（先设置仓库级身份，runner 默认没有）
     subprocess.run(["git", "config", "user.name", "LIUJEI"], cwd=ROOT)
