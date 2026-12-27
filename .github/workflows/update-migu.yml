@@ -1,0 +1,32 @@
+name: update-migu
+
+on:
+  push:
+    branches: [master]
+  # 北京时间 06:00 / 12:00 / 18:00 / 23:00（UTC 前两小时减8）
+  schedule:
+    - cron: '0 22 * * *'   # 北京 06:00
+    - cron: '0 4 * * *'    # 北京 12:00
+    - cron: '0 10 * * *'   # 北京 18:00
+    - cron: '0 15 * * *'   # 北京 23:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: migu-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 更新咪咕源
+        run: python scripts/update_migu.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
