@@ -3,7 +3,7 @@ name: update-migu
 on:
   push:
     branches: [master]
-  # 北京时间 06:00 / 12:00 / 18:00 / 23:00（UTC 前两小时减8）
+  # 北京时间 06:00 / 12:00 / 18:00 / 23:00（UTC = 北京-8）
   schedule:
     - cron: '0 22 * * *'   # 北京 06:00
     - cron: '0 4 * * *'    # 北京 12:00
@@ -22,8 +22,12 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: 更新咪咕源

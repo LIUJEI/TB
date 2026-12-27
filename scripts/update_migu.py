@@ -61,7 +61,9 @@ def main():
     OUT.write_text("\n".join(body) + "\n", encoding="utf-8")
     print(f"已写入 {OUT}：{len(migu)} 条 + {len(EXTRA_SECTIONS)} 个空分区（更新时间 {now}）")
 
-    # git commit + push
+    # git commit + push（先设置仓库级身份，runner 默认没有）
+    subprocess.run(["git", "config", "user.name", "LIUJEI"], cwd=ROOT)
+    subprocess.run(["git", "config", "user.email", "1950641438@qq.com"], cwd=ROOT)
     subprocess.run(["git", "add", "live/mg.txt"], cwd=ROOT)
     cm = subprocess.run(["git", "commit", "-m", f"自动更新 {GROUP}：{len(migu)} 条"],
                         cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="ignore")
